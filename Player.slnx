@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestJugador/TestJugador.csproj" />
+  <Project Path="Player.csproj" />
+</Solution>
